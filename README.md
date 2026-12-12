@@ -1,2 +1,2 @@
 # skylarschmidt.github.io
-This is my personal website for business journals and articles
+This is my personal website for my business journals and articles
